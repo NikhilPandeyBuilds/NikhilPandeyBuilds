@@ -1,35 +1,79 @@
+<div align="center">
+
 <img src="./banner.svg" alt="Nikhil Pandey" width="100%" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-nikhilpandeybuilds.github.io-0D1117?style=flat-square&logo=githubpages&logoColor=8B949E)](https://nikhilpandeybuilds.github.io)
-[![Email](https://img.shields.io/badge/Email-nikhilpandey.programming%40gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=8B949E)](mailto:nikhilpandey.programming@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-NikhilPandeyBuilds-0D1117?style=flat-square&logo=github&logoColor=8B949E)](https://github.com/NikhilPandeyBuilds)
+## [nikhilpandeybuilds.github.io](https://nikhilpandeybuilds.github.io)
+
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=F0F6FC)](mailto:nikhilpandey.programming@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=F0F6FC)](https://github.com/NikhilPandeyBuilds)
+
+</div>
 
 ---
 
-### About
+### `01 // OVERVIEW`
 
-Second-year B.Tech CSE (AI & ML) student at Lokmanya Tilak College of Engineering, Navi Mumbai. I build practical AI, computer vision, autonomous flight, and full-stack software systems.
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <h4>Summary</h4>
+      <p>B.Tech CSE (AI &amp; ML) '29 @ LTCE, Navi Mumbai.</p>
+      <p>Building defense C4ISR, vision compliance, autonomous flight, and full-stack software.</p>
+    </td>
+    <td width="48%" valign="top">
+      <h4><code>spec.yaml</code></h4>
 
-### Selected Work
-
-- **Rakshak OS (Drishti C4ISR)** — Multi-theater situational awareness platform with street, satellite, and 3D views, automated Course-of-Action (COA) analysis, and logistics tracking (`FastAPI`, `Next.js`, `SQLite`).
-- **Project Parakh** — Computer vision and OCR pipeline built for SIH26034 to inspect packaged commodity labels against Legal Metrology rules (`Python`, `Computer Vision`, `OCR`).
-- **Jeevni** — Healthcare diagnostics and care-coordination web application (`Next.js`, `Supabase`).
-- **SevaUpasak** — Hyperlocal surplus food redistribution and volunteer coordination platform (`Full-Stack`, `Supabase`).
-- **Campus Hub** — Multi-role college management system covering attendance, timetables, notices, and workflows (`Next.js`, `Supabase`).
-- **ArduPilot Lab** — Autonomous flight control setups, SITL simulations, and MAVLink telemetry experiments (`ArduPilot`, `Mission Planner`, `Python`).
-
-### Stack
-
-- **Languages:** `Python` `C` `C++` `Java` `TypeScript` `JavaScript` `SQL`
-- **AI, Vision & Autonomy:** `Computer Vision` `OCR` `Agentic Workflows` `ArduPilot` `Mission Planner` `pandas`
-- **Backend & Cloud:** `FastAPI` `Node.js` `Supabase` `SQLite` `Docker` `Vercel` `Git`
-
-### Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=NikhilPandeyBuilds&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F0F6FC&icon_color=8B949E&text_color=8B949E" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NikhilPandeyBuilds&layout=compact&hide_border=true&bg_color=0D1117&title_color=F0F6FC&text_color=8B949E" height="160" />
-</p>
+```yaml
+name: Nikhil Pandey
+track: B.Tech CSE (AI & ML) '29
+base: Navi Mumbai, IN
+focus:
+  - C4ISR & Geospatial
+  - Vision & OCR
+  - ArduPilot & Full-Stack
+  ```
+  </td>
+  ```
+  
+  ### `02 // ARCHITECTURE`
+  Mermaid
+  
+  ```
+  flowchart LR
+      A["Inputs<br/>Imagery · Scans · Telemetry"] --> B["AI / Rules<br/>Vision · OCR · COA"]
+      B --> C["State & APIs<br/>FastAPI · Supabase · SQLite"]
+      C --> D["Interface<br/>Next.js · Tactical HUD"]
+  ```
+  
+  ### `03 // TRACK RECORD`
+  
+  ### `04 // PROJECTS`
+  
+  **Project** | **Summary** | **Stack**
+  
+  **Rakshak OS** | Multi-theater C4ISR, COA analysis & logistics | `FastAPI` `Next.js` `SQLite`
+  
+  **Project Parakh** | Legal Metrology label CV & OCR validator (SIH26034) | `Python` `CV` `OCR`
+  
+  **Jeevni** | Diagnostic & care-coordination web app | `Next.js` `Supabase`
+  
+  **SevaUpasak** | Hyperlocal surplus food & volunteer dispatch | `Next.js` `Supabase`
+  
+  **Campus Hub** | Multi-role college management ERP | `Next.js` `Supabase`
+  
+  **ArduPilot Lab** | Autonomous flight configs, SITL & MAVLink | `ArduPilot` `Mission Planner`
+  
+  ### `05 // TECH STACK`
+  **Languages**
+  
+  **Frameworks & Infrastructure**
+  
+  **Tools & Hardware**
+  
+  ### `06 // CS & CREDENTIALS`
+  
+  ### `07 // TELEMETRY`
+  
+  ### `08 // ROADMAP`
