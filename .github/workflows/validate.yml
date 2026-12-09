@@ -1,0 +1,28 @@
+name: Validate Profile Assets
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate SVG XML & Internal Anchors
+        run: |
+          python3 -c "
+          import xml.etree.ElementTree as ET, pathlib, re
+          for svg in pathlib.Path('.').rglob('*.svg'):
+              ET.parse(svg)
+              print(f'Valid SVG: {svg}')
+          readme = pathlib.Path('README.md').read_text(encoding='utf-8')
+          anchors = set(re.findall(r'<a id=\"([^\"]+)\">', readme))
+          links = set(re.findall(r'href=\"#([^\"]+)\"', readme))
+          missing = links - anchors
+          assert not missing, f'Broken anchors: {missing}'
+          print(f'All {len(links)} internal anchors verified.')
+          "

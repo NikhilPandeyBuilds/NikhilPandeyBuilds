@@ -1,0 +1,30 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="55%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#0B192C"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="640" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="640" rx="18" fill="url(#grid)" opacity="0.62"/>
+  <rect x="1" y="1" width="1278" height="638" rx="17" stroke="#1E293B" stroke-width="2"/>
+  <path d="M 54 118 L 54 54 L 118 54" stroke="#38BDF8" stroke-width="4"/>
+  <path d="M 1226 118 L 1226 54 L 1162 54" stroke="#38BDF8" stroke-width="4"/>
+  <path d="M 54 522 L 54 586 L 118 586" stroke="#10B981" stroke-width="4"/>
+  <path d="M 1226 522 L 1226 586 L 1162 586" stroke="#10B981" stroke-width="4"/>
+  <rect x="946" y="82" width="230" height="38" rx="7" fill="#0F172A" stroke="#1E293B"/>
+  <circle cx="970" cy="101" r="5.5" fill="#10B981"/>
+  <text x="988" y="106" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" letter-spacing="1.2">SYSTEMS: ONLINE</text>
+  <text x="80" y="280" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="2">PROJECT PARAKH // SIH26034</text>
+  <rect x="80" y="310" width="760" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="80" y="366" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="25" font-weight="600">Computer Vision &amp; OCR Compliance Engine for Legal Metrology Rules</text>
+  <text x="80" y="558" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" letter-spacing="1">github.com/NikhilPandeyBuilds</text>
+</svg>
